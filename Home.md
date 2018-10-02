@@ -1,4 +1,3 @@
-# Home  
 Bienvenidos a la ampliación Forja que se ha completado en clase. Este proyecto será una ampliación para las clases que ya había con su respectivo aumento de los tests de cada clase. Se ha de seguir un formato preestablecido para no crear confusión en el desarrollo del proyecto. Por cada issue los programadores disponen de dos dias naturales para resolver la mejora y subirla como se nos ha explicado en clase.  
   
 ## Formato  
