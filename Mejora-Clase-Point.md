@@ -1,1 +1,2 @@
 # Ángulo formado con el eje de abscisas:  
+Este método calculará el ángulo formado entre el vector formado por el punto con el origen y el eje de abscisas. De forma matemática se calcula con el arcotangente del cateto opuesto (coordenada y) entre el cateto contiguo (coordenada x). Habrá que hacer un test para comprobar que el método cumple la función programada y se seguirá el [formato establecido](https://github.com/BrunoML1991/IWVG.SwC.BrunoMartin/wiki#formato).
