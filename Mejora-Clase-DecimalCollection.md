@@ -1,0 +1,2 @@
+# Cálculo de media:  
+Este método calculará la media de los valores que posea la clase. La media es la suma de todos los datos entre la cantidad de datos. Habrá que hacer un test para comprobar que el método cumple la función programada y se seguirá el [formato establecido](https://github.com/BrunoML1991/IWVG.SwC.BrunoMartin/wiki#formato).
